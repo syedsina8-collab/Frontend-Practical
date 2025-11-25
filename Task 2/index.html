@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Color Changer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Background Color Changer</h1>
+
+    <button class="blue" onclick="changeColor('blue')">Blue</button>
+    <button class="pink" onclick="changeColor('pink')">Pink</button>
+    <button class="yellow" onclick="changeColor('yellow')">Yellow</button>
+
+    <script>
+        function changeColor(color) {
+            document.body.style.backgroundColor = color;
+        }
+    </script>
+
+</body>
+</html>

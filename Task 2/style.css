@@ -1,0 +1,23 @@
+ body {
+            text-align: center;
+            padding-top: 100px;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            margin-bottom: 30px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 6px;
+        }
+
+        .blue { background-color: rgb(180, 220, 255); color: white; }
+        .pink { background-color: rgb(255, 187, 224); color: white; }
+        .yellow { background-color: rgb(255, 235, 162); color: white; }
